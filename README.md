@@ -13,11 +13,10 @@ pymavlink, or a simulator.
 ## Install
 
 ```bash
-pip install git+https://github.com/fitzyracing1/robot-tokens-ardupilot.git@feat/initial
+pip install git+https://github.com/fitzyracing1/robot-tokens-ardupilot
 ```
 
-Until the implementation PR is merged, install from the `feat/initial` branch
-as shown. Depends on [robot-tokens](https://github.com/fitzyracing1/robot-tokens).
+Depends on [robot-tokens](https://github.com/fitzyracing1/robot-tokens) from that repo's `main` branch.
 
 ## Usage
 
